@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Local scratch (simulated CSVs and chart outputs ARE versioned on purpose,
+# so the repo shows results without needing to run anything first)
+*.log
